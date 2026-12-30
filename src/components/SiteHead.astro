@@ -25,6 +25,10 @@ const schema = {
         document.documentElement.classList.toggle('sidebar-collapsed', localStorage.getItem('colorion-sidebar-collapsed') === '1');
       } catch {}
     </script>
+    <!-- Mac app promos are shown on macOS and iOS only; iPhone and iPad user agents also contain "Mac". -->
+    <script is:inline>
+      document.documentElement.classList.toggle('apple', /Mac|iPhone|iPad|iPod/.test(navigator.userAgent));
+    </script>
     <link rel="canonical" href={canonical} />
     <meta
       name="description"

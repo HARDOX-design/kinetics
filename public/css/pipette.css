@@ -3,6 +3,11 @@
    Pipette promo: sidebar, header, menu and gallery card
    ============================================================ */
 
+/* Iconbar and Pipette are Mac apps: hide every promo unless SiteHead marked an Apple device. */
+html:not(.apple) :is(.nav-promo, .sidebar-promo, .card-promo, .pipette-link) {
+  display: none !important;
+}
+
 .pipette-link,
 .pipette-card {
   --pipette: #a78bff;
